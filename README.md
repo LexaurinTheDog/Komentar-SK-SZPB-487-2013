@@ -22,3 +22,5 @@ Tento komentár je licencovaný pod **Apache License 2.0** (Apache-2.0) — pozr
 Komentár je poskytovaný „tak, ako je“, bez záruky správnosti či úplnosti, a nie je právnou radou. Pri riešení konkrétnej veci je potrebné overiť aktuálne znenie predpisov a obrátiť sa na advokáta.
 
 Ďalšie komentáre: [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog)
+
+[Judikatúra](judikatura/README.md)
